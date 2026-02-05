@@ -1,0 +1,58 @@
+version: "3.8"  # Modern version recommended over 1.1
+
+services:
+  postgres:
+    image: postgres:latest
+    container_name: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: cipherx
+      POSTGRES_PASSWORD: adijah20
+      POSTGRES_DB: schedules
+    ports:
+      - "5432:5432"
+    networks:
+      - backend
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  server:
+    build: ./server
+    container_name: backend
+    restart: always
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: cipherx
+      DB_PASSWORD: adijah20
+      DB_NAME: schedules
+    ports:
+      - "3000:3000"
+    networks:
+      - backend
+      - frontend
+    depends_on:
+      - postgres
+
+  client:
+    build: ./client
+    container_name: frontend
+    restart: always
+    depends_on:
+      - server
+    networks:
+      - backend
+      - frontend
+    ports:
+      - "80:8000"
+
+volumes:
+  postgres_data: # Persistent volume for Postgres data
+
+networks:
+  backend:
+    driver: bridge
+  frontend:
+    driver: bridge
+
+# Usage Example:

@@ -1,0 +1,7 @@
+users = [
+User("id": 1, "Username": "Dennis", "Password":"qwerty1234", "Location":"Nairobi", "Event":"The Ceo meeting"),
+User("id": 2, "Username": "Eric", "Password":"qwerty1234", "Location":"Karatina", "Event":"The Doctors Appointment"),
+User("id": 3, "Username": "kelvin", "Password":"qwerty1234", "Location":"Nyeri", "Event":"School meeting"),
+User("id": 4, "Username": "Brian", "Password":"qwerty1234", "Location":"Naivasha", "Event":"Dinner meeting"),
+User("id": 5, "Username": "Antoh", "Password":"qwerty1234", "Location":"Nakuru", "Event":"Church meeting"),
+]

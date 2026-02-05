@@ -1,0 +1,43 @@
+from models import users, events
+from fastapi import FastAPI
+from ..client.src import App
+app = FastAPI()
+
+
+@app.get("/"):
+def get_home():
+    return()
+
+
+
+@app.get("/events{id}"):
+def get_events(id: int):
+    for event in events:
+        if event.id == id:
+            return event
+        else:
+            return(<div><p>No events</p></div>)
+
+@app.post("/event"):
+def add_event(event: event):
+##add event enrty to the databse
+    event.append(event)
+    return event
+
+@app.put("/event"):
+def update_event(id: int, event: event):
+    for i in range(len(events)):
+         if events[i].id == id:
+##aupdate event entyr in the database
+             events[i] = event
+             return event
+
+    return ((<div><p>No events added</p></div>)
+
+@app.delete("/event"):
+def delete_event(id: int, event: event):
+    for i in range(len(events)):
+        if events[i].id == id:
+            ##delete the entry from database
+
+

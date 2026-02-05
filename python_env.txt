@@ -1,0 +1,2 @@
+C:\Users\Alex\AppData\Local\Python\bin
+C:\Users\Alex\AppData\Local\Python\pythoncore-3.14-64\Scripts

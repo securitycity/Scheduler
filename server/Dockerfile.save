@@ -1,0 +1,6 @@
+FROM postgres:17.2
+
+
+WORKDIR /server
+
+COPY 

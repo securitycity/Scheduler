@@ -1,0 +1,7 @@
+events = [
+Event("id": 1, "username": "Dennis", "eventlocation":"Nairobi", "eventname":"The Ceo meeting"),
+Event("id": 2, "username": "Eric", "eventlocation":"Karatina", "eventname":"The Doctors Appointment"),
+Event("id": 3, "username": "kelvin", "eventlocation":"Nyeri", "eventname":"School meeting"),
+Event("id": 4, "username": "Brian", "eventlocation":"Naivasha", "eventname":"Dinner meeting"),
+Event("id": 5, "username": "Antoh", "eventlocation":"Nakuru", "eventname":"Church meeting"),
+]
